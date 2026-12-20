@@ -23,4 +23,5 @@ I usually play ponytown if im bored but feel free to int . or jus sit besides me
 
 : DNI list : If you dislike sensitive people, if you are racist, if you are a homo/transphobic person, if you support nazi, if you support trump, ice and think the Epstein files are funny. Dni if you like/support darkships, proships n more. ( also dont start drama with me theres no point in doing that ).
 
-AHH TY FOR READIN THIS !!! BUH BYE !!!
+## FARWELL MY DEAR !!
+I LOVE ANYONE ,, SO I SHARE MY PEACE N LOVE TO YOU (unless yer on the dni list) !!! BUT THANK YOU, FOR READING THIS !!
