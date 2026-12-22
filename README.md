@@ -21,9 +21,16 @@ I usually play ponytown if im bored but feel free to int . or jus sit besides me
 
 I CAN ALSO BE **VERY** FRICKIN SHY,, AGH. So please reach out to me through whisper or so if you see me sitting besides you.... Otherwise I'll just sit besides you. Idm if you move away tbh.
 
-**: (main) DNI list :** If you dislike sensitive people, if you are racist, if you are a homo/transphobic person, if you support nazi, if you support trump, ice and think the Epstein files are funny. Dni if you like/support darkships, proships n more. ( also dont start drama with me theres no point in doing that ).
+**: (main) DNI list :** If you dislike sensitive people, if you are racist, if you are a homo/transphobic person, if you support nazi, if you support trump, ice and think the Epstein files n SA are/is funny or so. Dni if you like/support darkships, proships n more. ( also dont start drama with me theres no point in doing that ).
+
+**: BEATLES fans DNI list:** If you animate, draw, enjoy to talk or joke about any of The Beatle members doing sexual stuff to eachother ( includes if you do fanfics or more of them abusing eachother sexually or so), if you joke about their death, if you draw any of the members doing SH, if you enjoy drawing/animating them nude (unless youre doin anatomy practice on em before puttin on clothes or smth ) ,, and more ... **If you´re a Beatle fan that notices something you like/do here , dont even speak to me.**
 
 *' Also if you RPF yumeship dni, thanks '*
 
+
+**: BEATLES fans IWC/IWEC list:** If you have an oc and see/make them inna relationship w any of the members or wives ( for me, it sounds very cute n so, but its not canon/real n never will be ,, sorry !!! But its the truth !!! ), If you claim that you´re a persons/characters n1 fan n no one else is, if you 
+
 ## FARWELL MY DEAR !!
-***I LOVE ANYONE ,, SO I SHARE MY PEACE N LOVE TO YOU !!! BUT THANK YOU, FOR READING THIS !!!***
+***I LOVE ANYONE ,, SO I SHARE MY PEACE N LOVE TO YOU !!! BUT THANK YOU, FOR READING THIS !!!*** 
+
+# STILL A WIP.
